@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Gestor de Inventario de Materiales",
+  "description": "Una aplicación web para registrar y gestionar el ingreso y egreso de materiales en un inventario, rastreando quién entrega y quién recibe cada artículo.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
